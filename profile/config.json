@@ -1,0 +1,125 @@
+{
+  "theme": "mono",
+  "username": "fenil67",
+  "name": "FENIL",
+  "role": "Software engineer. Full-stack and AI systems.",
+  "location": "Chicago, IL",
+  "avatar": { "file": "avatar.png", "grid": 72, "crop": { "left": 36, "top": 44, "size": 408 }, "evenLight": 0.1, "spread": 4, "headroom": 0.16 },
+  "about": [
+    { "message": "building Utir, private hosting for AI-built web apps", "date": "now" },
+    { "message": "shipped a CLI and MCP server so AI agents can deploy apps", "date": "2026" },
+    { "message": "founded Utir", "date": "Jul 2026" },
+    { "message": "finished MS in Computer Science, Illinois Tech", "date": "May 2025" },
+    { "message": "built Shopify storefronts and Node.js services at Dynamic Dreamz", "date": "Dec 2021" },
+    { "message": "init: data analyst intern, Python and SQL", "date": "Dec 2020" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Kafka", "icon": "apachekafka" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "MCP", "icon": "modelcontextprotocol" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Actions", "icon": "githubactions" }
+  ],
+  "projects": [
+    {
+      "name": "AutoAnalyst-AI",
+      "url": "https://github.com/fenil67/AutoAnalyst-AI",
+      "description": "AI agent that answers questions about your CSVs by writing and running Python in a sandbox.",
+      "language": "Python",
+      "tags": ["LangChain", "E2B", "React"]
+    },
+    {
+      "name": "utir",
+      "url": "https://github.com/fenil67/utir",
+      "description": "MCP server security scanner. Checks for vulnerabilities and auth issues, then scores 0-100.",
+      "language": "TypeScript",
+      "tags": ["MCP", "Semgrep", "Bandit"]
+    },
+    {
+      "name": "market-data-service",
+      "url": "https://github.com/fenil67/market-data-service",
+      "description": "Event-driven price service. Kafka streams updates while a consumer computes moving averages.",
+      "language": "Python",
+      "tags": ["Kafka", "Redis", "FastAPI"]
+    },
+    {
+      "name": "ai-data-scanner",
+      "url": "https://github.com/fenil67/ai-data-scanner",
+      "description": "CorpBrain: chat with your PDFs and CSVs, with citations back to the source passages.",
+      "language": "Python",
+      "tags": ["RAG", "Streamlit", "FAISS"]
+    }
+  ],
+  "links": [
+    { "name": "utir.dev", "icon": "globe", "url": "https://utir.dev" },
+    { "name": "Ask my AI", "icon": "chat", "url": "https://fenil-corp-brain.streamlit.app/" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/pfenil" },
+    { "name": "Email", "icon": "gmail", "url": "mailto:pfenil286@gmail.com" }
+  ],
+  "ignoreReposForLanguages": ["fenil67", "github-readme-stats"],
+  "loopSeconds": 13,
+  "themes": {
+    "red": {
+      "light": {
+        "card": "#FBF3EC",
+        "border": "#EAD3CC",
+        "text": "#1E0B0C",
+        "muted": "#7A5E5A",
+        "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      },
+      "dark": {
+        "card": "#140A0B",
+        "border": "#2E1A1C",
+        "text": "#FBF3EC",
+        "muted": "#A98F8B",
+        "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      }
+    },
+    "mono": {
+      "plainLogos": true,
+      "light": {
+        "card": "#FAFAFA",
+        "border": "#DCDCDE",
+        "text": "#111113",
+        "muted": "#66666B",
+        "languages": ["#0A0A0B", "#808086", "#45454A", "#A6A6AC", "#626268", "#C6C6CB"],
+        "squares": ["#EBEBED", "#CDCDD1", "#96969C", "#3A3A3E", "#0A0A0B"]
+      },
+      "dark": {
+        "card": "#0C0C0D",
+        "border": "#2A2A2D",
+        "text": "#F5F5F6",
+        "muted": "#9A9AA0",
+        "languages": ["#FFFFFF", "#85858B", "#C2C2C7", "#5E5E64", "#A3A3A9", "#424247"],
+        "squares": ["#1C1C1F", "#3E3E42", "#6E6E74", "#C6C6CB", "#FFFFFF"]
+      }
+    },
+    "blue": {
+      "light": {
+        "card": "#F1F6FD",
+        "border": "#CFDDF0",
+        "text": "#0A1626",
+        "muted": "#55677F",
+        "squares": ["#E0E9F5", "#B6D3F7", "#6FA8EE", "#1F6FEB", "#0B3D91"]
+      },
+      "dark": {
+        "card": "#0A101C",
+        "border": "#1B2A44",
+        "text": "#F0F6FF",
+        "muted": "#8FA3BF",
+        "squares": ["#101C31", "#0D2F63", "#1650A6", "#2F81F7", "#79B8FF"]
+      }
+    }
+  }
+}
