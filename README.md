@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats: 410 commits, 45 PRs, 0 issues, 4 stars, 11 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages: Python 69%, TypeScript 29%, JavaScript 2%, Shell &lt;1%, CSS &lt;1%, Other &lt;1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats: 391 commits, 46 PRs, 0 issues, 4 stars, 10 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages: Python 69%, TypeScript 29%, JavaScript 2%, CSS &lt;1%, Shell &lt;1%, Other &lt;1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" width="100%" alt="Contributions: 450 in the last year, current streak 7 days, longest streak 12 days (Dec 5 - Dec 16)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" width="100%" alt="Contributions: 431 in the last year, current streak 8 days, longest streak 12 days (Dec 5 - Dec 16)"></picture>
 </p>
 
 <p align="center">
